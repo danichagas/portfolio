@@ -215,7 +215,7 @@ export function App() {
                 <span className="font-medium text-slate-200">
                   equilíbrio
                 </span>{' '}
-                 entre um design minimalista e intuitivo no front-end e um código limpo, escalável e bem estruturado no back-end.
+                 entre um design bem feito e intuitivo no front-end e um código limpo, escalável e bem estruturado no back-end.
               </p>
               <p>
                 Atualmente, concentro meu trabalho no desenvolvimento web full stack, projetando APIs robustas, modelando bancos de dados eficientes e criando interfaces modernas e responsivas. Gosto de atuar em todas as etapas do ciclo de vida do {' '}
@@ -227,7 +227,7 @@ export function App() {
                 , colaborando para transformar regras de negócio complexas em produtos digitais fluidos e confiáveis.
               </p>
               <p>
-                Fora do código em produção, estou em constante aprendizado explorando novas arquiteturas, boas práticas de engenharia e compartilhando conhecimento por meio de projetos abertos e estudos contínuos sobre tecnologia, e também sou apaixonado por esportes .
+                Fora do código em produção, estou em constante aprendizado explorando novas arquiteturas, boas práticas de engenharia e compartilhando conhecimento por meio de projetos abertos e estudos contínuos sobre tecnologia, e também sou apaixonado por esportes.
               </p>
             </div>
           </section>

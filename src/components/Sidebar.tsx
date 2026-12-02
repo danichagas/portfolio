@@ -61,7 +61,7 @@ export function Sidebar({ activeSection, onSelectSection }: SidebarProps) {
           style={{ animationDelay: '190ms' }}
           className="animate-fade-in mt-4 max-w-xs line-clamp-2 leading-normal text-slate-400"
         >
-          Desenvolvedor focado em performance e experiência.
+          Transformando problemas complexos em código simples e escalável.
         </p>
 
         <nav
