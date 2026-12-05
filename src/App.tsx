@@ -57,6 +57,27 @@ const EXPERIENCES: ExperienceItem[] = [
 ];
 
 const PROJECTS: ProjectItem[] = [
+    {
+    title: 'Atlas NÓS',
+    href: 'https://github.com/danichagas/atlas-nos',
+    description:
+      'Um atlas geográfico privado e colaborativo para casais. Marquem no mapa os lugares que contam a história de vocês e selem cápsulas do tempo que só se abrem quando a data chegar ou quando vocês estiverem fisicamente no mesmo ponto.',
+    thumbnail: '/projects/tela-cadastro.jpg',
+    thumbnailAlt: 'Prévia visual do projeto Atlas NÓS',
+    tags: [
+      'TypeScript',
+      'React.js',
+      'Node.js',
+      'Nest.js',
+      'RabbitMQ',
+      'Tailwind CSS',
+      'Prisma',
+      'JWT',
+      'Docker',
+      'Vite',
+      'PostgreSQL',
+    ],
+  },
   {
     title: 'Route Optimizer API',
     href: 'https://github.com/danichagas/Route-Optimizer-API',
